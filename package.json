@@ -1,0 +1,29 @@
+{
+  "name": "gymcity-qa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GymCity staging QA — Playwright, JavaScript, Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:01": "playwright test tests/01-data-isolation.spec.js --headed",
+    "test:02": "playwright test tests/02-signup-login.spec.js --headed",
+    "gym-studio-signup": "playwright test tests/create-account-gym-or-studio.spec.js --headed --project=\"Google Chrome\" --reporter=list",
+    "gs": "playwright test tests/create-account-gym-or-studio.spec.js --headed --project=\"Google Chrome\" --reporter=list",
+    "test:03": "playwright test tests/03-plans-payments.spec.js --headed",
+    "test:04": "playwright test tests/04-members.spec.js --headed",
+    "test:05": "playwright test tests/05-gym-owner-day.spec.js --headed",
+    "test:06": "playwright test tests/06-trainers.spec.js --headed",
+    "test:07": "playwright test tests/07-public-profile-website.spec.js --headed",
+    "test:08": "playwright test tests/08-android-matches-web.spec.js --headed",
+    "test:09": "playwright test tests/09-admin-console.spec.js --headed",
+    "test:10": "playwright test tests/10-close-delete-account.spec.js --headed",
+    "setup": "node scripts/install-chromium.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "dotenv": "^17.0.0"
+  }
+}

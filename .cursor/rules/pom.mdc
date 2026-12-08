@@ -1,0 +1,17 @@
+---
+description: GymCity Playwright POM and OOP rules
+alwaysApply: true
+---
+
+- Reuse existing classes and methods. Do not create duplicate code or duplicate methods.
+- Keep methods generic and reusable. Locators stay inside page classes only.
+- Separate Page Objects (`pages/`), Test Cases (`tests/`), and Utilities (`services/`).
+- Pages extend `BasePage`. Follow OOP, POM, and SOLID.
+- Only modify files related to the requested change. Minimum code. Never rewrite unchanged code.
+- Never generate full files unless requested. Return only the changed code.
+- No hardcoded waits. Use `waitVisible` / locator `waitFor` from `BasePage`.
+- Reuse helpers in `services/Env.js` and `services/Accounts.js`.
+- Never close or delete section-3 demo accounts. Staging only — no production.
+- Never write or expand tests without the user's permission when they asked to wait.
+- Always update `FLOW-DOCUMENTATION.md` after any URL, page, test, account, script, or locator change.
+- When a bug is found, append one report to `BUG-REPORT.md` (section 7 format). Do not skip or overwrite.
